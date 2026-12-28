@@ -1,0 +1,17 @@
+{
+  "cv_type": "RepeatedStratifiedKFold (manual loop, one StratifiedKFold per seed)",
+  "n_splits": 10,
+  "n_repeats": 3,
+  "random_seeds": [
+    42,
+    43,
+    44
+  ],
+  "shuffle": true,
+  "target_column": "environmental_condition",
+  "id_column": "row_id",
+  "applied_on": "development partition only",
+  "n_development_rows": 11952,
+  "dataset_version": "data_clean.csv | 15000 rows | sha256:53d647260202 | cleaning script v1.0",
+  "note": "Exchangeability assumption: NOT a future-prediction evaluation."
+}

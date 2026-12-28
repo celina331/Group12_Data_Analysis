@@ -1,0 +1,3 @@
+group_id_candidate,n_groups,obs_per_group_min,obs_per_group_median,obs_per_group_max,zones_per_group_max,groups_with_stable_coordinates,overlapping_groups,reason,valid
+sensor_node_id,30,363,395.5,441,5,0,30,a group appears in several zones; only 0/30 groups have stable coordinates; 30/30 groups overlap spatially,False
+field_zone,5,2306,2382.0,2489,1,0,5,5/5 groups overlap spatially,False

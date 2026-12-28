@@ -1,0 +1,6 @@
+{
+  "spatial_groupkfold_run": false,
+  "grouping_column": null,
+  "reason": "no reliable independent spatial group (see spatial_group_decision.md)",
+  "folds": []
+}

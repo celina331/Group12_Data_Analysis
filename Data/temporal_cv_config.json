@@ -1,0 +1,14 @@
+{
+  "cv_type": "sklearn.model_selection.TimeSeriesSplit (expanding window)",
+  "n_splits": 5,
+  "gap": 48,
+  "gap_unit": "rows (= 24 h at 30 min)",
+  "test_size": "default: n_development_rows // (n_splits + 1)",
+  "timestamp_column": "timestamp",
+  "ordering_rule": "development sorted by timestamp; train < gap < validation; gap rows excluded from both",
+  "stratification": "none (would break chronological order)",
+  "sampling_interval_verified_30min": true,
+  "applied_on": "development partition only",
+  "n_development_rows": 11952,
+  "dataset_version": "data_clean.csv | 15000 rows | sha256:53d647260202 | cleaning script v1.0"
+}

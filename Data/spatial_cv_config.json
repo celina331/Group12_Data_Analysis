@@ -1,0 +1,12 @@
+{
+  "group_definition": "none: no reliable independent spatial group",
+  "grouping_column": null,
+  "candidates_studied": [
+    "sensor_node_id",
+    "field_zone"
+  ],
+  "n_splits": null,
+  "applied_on": "development partition only",
+  "dataset_version": "data_clean.csv | 15000 rows | sha256:53d647260202 | cleaning script v1.0",
+  "decision": "do not run GroupKFold"
+}

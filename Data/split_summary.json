@@ -1,0 +1,30 @@
+{
+  "split_rule": "chronological: development | gap | final test (latest rows); no shuffling",
+  "test_fraction": 0.2,
+  "time_column": "timestamp",
+  "sampling_interval_verified_30min": true,
+  "date_boundaries": {
+    "development": [
+      "2024-01-01 00:00:00",
+      "2024-09-05 23:30:00"
+    ],
+    "gap": [
+      "2024-09-06 00:00:00",
+      "2024-09-06 23:30:00"
+    ],
+    "test": [
+      "2024-09-07 00:00:00",
+      "2024-11-08 11:30:00"
+    ]
+  },
+  "row_counts": {
+    "development": 11952,
+    "gap": 48,
+    "test": 3000,
+    "total": 15000
+  },
+  "gap_size_hours": 24,
+  "gap_size_rows": 48,
+  "dataset_version": "data_clean.csv | 15000 rows | sha256:53d647260202 | cleaning script v1.0",
+  "validation_scope_note": "This fixed future-time test answers 'how well do we predict later observations'. It does not measure generalisation to a new sensor or zone (see spatial_group_decision.md: spatial groups are not valid), so it is not a test for a new-location objective."
+}
