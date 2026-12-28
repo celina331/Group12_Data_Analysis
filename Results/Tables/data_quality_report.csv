@@ -1,0 +1,39 @@
+Scope,Item,Result
+column,row_id,Data type: int64 | Missing: 0 | Unique: 15000 | Invalid: Not checked
+column,timestamp,Data type: datetime64[ns] | Missing: 0 | Unique: 15000 | Invalid: Not checked
+column,sensor_node_id,Data type: object | Missing: 0 | Unique: 30 | Invalid: Not checked
+column,field_zone,Data type: object | Missing: 0 | Unique: 5 | Invalid: Not checked
+column,latitude,Data type: float64 | Missing: 0 | Unique: 14957 | Invalid: Not checked
+column,longitude,Data type: float64 | Missing: 0 | Unique: 14929 | Invalid: Not checked
+column,crop_type,Data type: object | Missing: 0 | Unique: 5 | Invalid: Not checked
+column,growth_stage,Data type: object | Missing: 0 | Unique: 5 | Invalid: Not checked
+column,air_temperature_c,Data type: float64 | Missing: 0 | Unique: 1929 | Invalid: Not checked
+column,relative_humidity_pct,Data type: float64 | Missing: 0 | Unique: 4780 | Invalid: 0
+column,soil_temperature_c,Data type: float64 | Missing: 0 | Unique: 2041 | Invalid: Not checked
+column,soil_moisture_pct,Data type: float64 | Missing: 0 | Unique: 5471 | Invalid: 0
+column,soil_ph,Data type: float64 | Missing: 0 | Unique: 396 | Invalid: 0
+column,soil_ec_ds_m,Data type: float64 | Missing: 0 | Unique: 301 | Invalid: 0
+column,nitrogen_mg_kg,Data type: float64 | Missing: 0 | Unique: 7452 | Invalid: 0
+column,phosphorus_mg_kg,Data type: float64 | Missing: 0 | Unique: 5435 | Invalid: 0
+column,potassium_mg_kg,Data type: float64 | Missing: 0 | Unique: 7459 | Invalid: 0
+column,atmospheric_pressure_hpa,Data type: float64 | Missing: 0 | Unique: 3147 | Invalid: Not checked
+column,solar_radiation_w_m2,Data type: float64 | Missing: 0 | Unique: 6582 | Invalid: 0
+column,light_intensity_lux,Data type: float64 | Missing: 0 | Unique: 6821 | Invalid: 0
+column,wind_speed_m_s,Data type: float64 | Missing: 0 | Unique: 1044 | Invalid: 0
+column,wind_direction_deg,Data type: float64 | Missing: 0 | Unique: 12189 | Invalid: 0
+column,rainfall_mm,Data type: float64 | Missing: 0 | Unique: 1236 | Invalid: 0
+column,leaf_wetness_pct,Data type: float64 | Missing: 0 | Unique: 4704 | Invalid: 0
+column,co2_ppm,Data type: float64 | Missing: 0 | Unique: 9895 | Invalid: Not checked
+column,evapotranspiration_mm,Data type: float64 | Missing: 0 | Unique: 512 | Invalid: 0
+column,irrigation_status,Data type: object | Missing: 0 | Unique: 2 | Invalid: Not checked
+column,irrigation_amount_l,Data type: float64 | Missing: 0 | Unique: 2807 | Invalid: 0
+column,water_flow_rate_l_min,Data type: float64 | Missing: 0 | Unique: 1217 | Invalid: 0
+column,battery_level_pct,Data type: float64 | Missing: 0 | Unique: 5376 | Invalid: 0
+column,signal_strength_dbm,Data type: float64 | Missing: 0 | Unique: 4737 | Invalid: Not checked
+column,sensor_status,Data type: object | Missing: 0 | Unique: 3 | Invalid: Not checked
+column,environmental_condition,Data type: object | Missing: 0 | Unique: 5 | Invalid: Not checked
+dataset,Duplicated rows excluding row_id,0
+dataset,Duplicated timestamps,0
+dataset,Invalid timestamps,0
+dataset,Most common timestamp interval,0 days 00:30:00
+dataset,Total invalid values in checked columns,0

@@ -1,0 +1,6 @@
+Variable 1,Variable 2,Correlation
+air_temperature_c,soil_temperature_c,0.9614300025048754
+air_temperature_c,evapotranspiration_mm,0.9105388712131728
+solar_radiation_w_m2,light_intensity_lux,0.989516138233935
+solar_radiation_w_m2,evapotranspiration_mm,0.9733528778420316
+light_intensity_lux,evapotranspiration_mm,0.9632089585471985

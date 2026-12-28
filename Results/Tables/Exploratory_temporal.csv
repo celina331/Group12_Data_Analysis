@@ -1,0 +1,41 @@
+section,metric,value,interpretation
+interval,n_timestamps,15000,
+interval,n_invalid_timestamps,0,
+interval,min_timestamp,2024-01-01 00:00:00,
+interval,max_timestamp,2024-11-08 11:30:00,
+interval,sorted_chronologically,True,order of the original file (before our sort)
+interval,duplicated_timestamps,0,
+interval,expected_interval,0 days 00:30:00,
+interval,most_common_interval,0 days 00:30:00,
+interval,intervals_equal_30min,14999,out of 14999
+interval,intervals_longer_than_30min,0,missing intervals / gaps
+interval,intervals_shorter_than_30min,0,irregular or duplicated
+interval,estimated_missing_observations,0,"estimate only, no row created"
+interval,days_with_fewer_than_48_obs,1,sparse periods (last day is partial)
+interval,is_regular,True,
+acf,air_temperature_c | ACF at lags 1/12/48/96,0.84 / -0.00 / 0.84 / 0.84,lag 48 = 24 h: high value means a daily cycle
+acf,solar_radiation_w_m2 | ACF at lags 1/12/48/96,0.92 / -0.14 / 0.94 / 0.94,lag 48 = 24 h: high value means a daily cycle
+acf,relative_humidity_pct | ACF at lags 1/12/48/96,0.68 / 0.00 / 0.69 / 0.69,lag 48 = 24 h: high value means a daily cycle
+acf,soil_moisture_pct | ACF at lags 1/12/48/96,-0.01 / 0.00 / 0.01 / -0.01,no daily cycle
+test,air_temperature_c | ADF,"stat=-23.28, p=<0.001",p<0.05: unit root rejected (compatible with stationarity)
+test,air_temperature_c | KPSS,"stat=0.016, p=>=0.1",stationarity not rejected
+test,air_temperature_c | Ljung-Box lag 12,"stat=59143.6, p=<0.001",significant autocorrelation (not white noise)
+test,air_temperature_c | Ljung-Box lag 48,"stat=258048.1, p=<0.001",significant autocorrelation (not white noise)
+test,solar_radiation_w_m2 | ADF,"stat=-33.08, p=<0.001",p<0.05: unit root rejected (compatible with stationarity)
+test,solar_radiation_w_m2 | KPSS,"stat=0.003, p=>=0.1",stationarity not rejected
+test,solar_radiation_w_m2 | Ljung-Box lag 12,"stat=59763.4, p=<0.001",significant autocorrelation (not white noise)
+test,solar_radiation_w_m2 | Ljung-Box lag 48,"stat=230329.8, p=<0.001",significant autocorrelation (not white noise)
+test,relative_humidity_pct | ADF,"stat=-23.44, p=<0.001",p<0.05: unit root rejected (compatible with stationarity)
+test,relative_humidity_pct | KPSS,"stat=0.042, p=>=0.1",stationarity not rejected
+test,relative_humidity_pct | Ljung-Box lag 12,"stat=39273.9, p=<0.001",significant autocorrelation (not white noise)
+test,relative_humidity_pct | Ljung-Box lag 48,"stat=171555.6, p=<0.001",significant autocorrelation (not white noise)
+test,soil_moisture_pct | ADF,"stat=-123.12, p=<0.001",p<0.05: unit root rejected (compatible with stationarity)
+test,soil_moisture_pct | KPSS,"stat=0.095, p=>=0.1",stationarity not rejected
+test,soil_moisture_pct | Ljung-Box lag 12,"stat=9.1, p=0.6974",no autocorrelation detected (close to white noise)
+test,soil_moisture_pct | Ljung-Box lag 48,"stat=49.9, p=0.3969",no autocorrelation detected (close to white noise)
+seasonality,air_temperature_c | daily-cycle amplitude / std,2.66,strong daily cycle
+seasonality,solar_radiation_w_m2 | daily-cycle amplitude / std,2.51,strong daily cycle
+seasonality,relative_humidity_pct | daily-cycle amplitude / std,2.39,strong daily cycle
+seasonality,soil_moisture_pct | daily-cycle amplitude / std,0.28,weak or no daily cycle
+seasonality,min/max observations per hour,624 / 626,sampling is balanced across hours
+drift,chi2 target x month,"chi2=36.5, p=0.6276, Cramer V=0.025",look at effect size V: small V means negligible drift even if p is small
