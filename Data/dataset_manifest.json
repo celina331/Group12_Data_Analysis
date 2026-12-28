@@ -1,0 +1,49 @@
+{
+    "source_file": "precision_agriculture_dataset.csv",
+    "number_of_rows": 15000,
+    "original_number_of_columns": 33,
+    "target": "environmental_condition",
+    "row_id_definition": "Unique sequential ID assigned to each original observation",
+    "most_common_timestamp_interval": "0 days 00:30:00",
+    "clean_dataset_columns": [
+        "row_id",
+        "timestamp",
+        "environmental_condition",
+        "crop_type",
+        "growth_stage",
+        "air_temperature_c",
+        "relative_humidity_pct",
+        "soil_temperature_c",
+        "soil_moisture_pct",
+        "soil_ph",
+        "soil_ec_ds_m",
+        "nitrogen_mg_kg",
+        "phosphorus_mg_kg",
+        "potassium_mg_kg",
+        "atmospheric_pressure_hpa",
+        "solar_radiation_w_m2",
+        "light_intensity_lux",
+        "wind_speed_m_s",
+        "wind_direction_deg",
+        "rainfall_mm",
+        "leaf_wetness_pct",
+        "co2_ppm",
+        "evapotranspiration_mm"
+    ],
+    "metadata_columns": [
+        "row_id",
+        "sensor_node_id",
+        "field_zone",
+        "latitude",
+        "longitude",
+        "battery_level_pct",
+        "signal_strength_dbm",
+        "sensor_status"
+    ],
+    "removed_leakage_columns": [
+        "irrigation_status",
+        "irrigation_amount_l",
+        "water_flow_rate_l_min"
+    ],
+    "script_version": "1.0"
+}

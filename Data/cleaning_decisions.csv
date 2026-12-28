@@ -1,0 +1,8 @@
+scope,column_or_rule,action,reason,evidence,fixed_or_learned
+column,irrigation_status,drop,Perfectly identifies the target classes,Crosstab: On only for Dry_Stress,fixed
+column,irrigation_amount_l,drop,Directly linked to irrigation status,Always 0 when irrigation is Off,fixed
+column,water_flow_rate_l_min,drop,Directly linked to irrigation status,Always 0 when irrigation is Off,fixed
+column,"sensor_node_id, field_zone, latitude, longitude, battery_level_pct, signal_strength_dbm, sensor_status",move to metadata,"Sensor, location and device information kept for auditing",Metadata separation decision,fixed
+values,Missing values,no action,No missing values were detected,0 missing values,fixed
+values,Outliers,keep,Potentially meaningful agricultural observations,No outlier removal applied,fixed
+values,Scaling and imputation,not applied,Learned transformations must be fitted inside training folds,Prevent data leakage during cross-validation,fixed
